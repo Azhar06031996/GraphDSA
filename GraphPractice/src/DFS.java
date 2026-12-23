@@ -22,7 +22,6 @@ public class DFS {
         for(int i=0;i<n;i++){
             visited[i]=0;
         }
-        dfs(0,adj,visited);
         for(int i=0;i<n;i++){
             if(visited[i]==0)
                 dfs(i,adj,visited);
